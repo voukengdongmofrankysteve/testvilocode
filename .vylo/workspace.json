@@ -1,0 +1,12 @@
+{
+  "formatter": "prettier",
+  "linter": "eslint",
+  "aiModel": "claude-sonnet-4-20250514",
+  "aiProvider": "anthropic",
+  "aiAutoApply": false,
+  "ghostAutocomplete": false,
+  "autoSave": true,
+  "autoSaveIntervalMs": 30000,
+  "tabSize": 4,
+  "wordWrap": false
+}
